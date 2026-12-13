@@ -155,7 +155,7 @@ export default function Home() {
       setDescription("");
 
       setEditingId(null);
-      setFormTitle("");
+      setFormTitle("Register New Server");
 
       await fetchServers();
     } catch (err) {
@@ -221,31 +221,30 @@ export default function Home() {
             className="flex-1 rounded-lg border border-slate-300 p-3"
           />
 
-<div className="flex gap-3 md:col-span-2">
-          <button
-            type="submit"
-            disabled={saving}
-            className="flex-1 rounded-lg bg-blue-600 p-3 font-medium text-white hover:bg-blue-700 disabled:opacity-50"
-          >
-            {saving
-              ? editingId
-                ? "Updating..."
-                : "Saving..."
-              : editingId
-                ? "Save Changes"
-                : "Add Server"}
-          </button>
-          { editingId && (
+          <div className="flex gap-3 md:col-span-2">
             <button
-              type="button"
-              onClick={handleCancelEdit}
-              className="flex-1 rounded-lg bg-slate-500 p-3 font-medium text-white hover:bg-slate-600"
+              type="submit"
+              disabled={saving}
+              className="flex-1 rounded-lg bg-blue-600 p-3 font-medium text-white hover:bg-blue-700 disabled:opacity-50"
+            >
+              {saving
+                ? editingId
+                  ? "Updating..."
+                  : "Saving..."
+                : editingId
+                  ? "Save Changes"
+                  : "Add Server"}
+            </button>
+            {editingId && (
+              <button
+                type="button"
+                onClick={handleCancelEdit}
+                className="flex-1 rounded-lg bg-slate-500 p-3 font-medium text-white hover:bg-slate-600"
               >
                 Cancel Edit
-                </button>
-          )}
+              </button>
+            )}
           </div>
-        
         </form>
 
         {message && <p className="mt-4 text-green-600">{message}</p>}
