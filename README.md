@@ -38,3 +38,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ## Development
 
 ServerDesk is currently under active development.
+
+## Project Status
+
+The core CRUD functionality is implemented.
+Docker deployment is the next development milestone.

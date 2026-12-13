@@ -40,3 +40,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Environment variables
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
