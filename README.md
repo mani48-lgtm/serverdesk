@@ -37,7 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Development
 
-ServerDesk is currently under active development.
+ServerDesk is a powerful infrastructure management tool.
 
 ## Project Status
 
