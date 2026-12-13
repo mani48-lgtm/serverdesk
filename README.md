@@ -37,7 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Development
 
-ServerDesk is a server management platform.
+ServerDesk is a server management platform for infrastructure management.
 
 ## Project Status
 
