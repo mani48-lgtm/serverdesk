@@ -43,3 +43,7 @@ ServerDesk is a platform for managing Linux servers.
 
 The core CRUD functionality is implemented.
 Docker deployment is the next development milestone.
+
+## Deployment
+
+ServerDesk will be deployed using Docker.
