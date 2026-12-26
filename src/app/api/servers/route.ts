@@ -3,17 +3,9 @@ import { pool } from "@/lib/db";
 
 export async function GET() {
   try {
-    const result = await pool.query(`
-      SELECT
-        id,
-        name,
-        ip_address,
-        environment,
-        description,
-        created_at
-      FROM servers
-      ORDER BY id ASC
-    `);
+    const result = await pool.query(
+      `SELECT id, name, ip_address, environment, description, created_at FROM servers ORDER BY id ASC`,
+    );
 
     return NextResponse.json({
       success: true,
